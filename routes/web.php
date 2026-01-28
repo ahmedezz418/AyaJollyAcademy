@@ -405,3 +405,6 @@ Route::group(['namespace' => 'Web', 'middleware' => ['check_mobile_app', 'impers
   Route::post('/forms/{url}/store', 'FormsController@store');
 
 }); // هذا هو إغلاق group الرئيسي الأخير
+Route::get('/git-test', function () {
+    return 'GIT OK - ' . now();
+});
