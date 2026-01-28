@@ -934,7 +934,7 @@
                             <p style="color: var(--bright-red); font-weight: 700;">50% OFF - Limited Time</p>
                         </div>
                         <a href="#enrollment-form" class="btn btn-primary" style="width: 100%; margin-top: 20px;">
-                            <i class="fas fa-shopping-cart"></i> ENROLL NOW WITH 50% OFF
+                            <i class="fas fa-shopping-cart"></i> ENROLL NOW WITH 500% OFF
                         </a>
                     </div>
                 </div>
