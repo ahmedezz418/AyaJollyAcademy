@@ -930,7 +930,7 @@
                             <li><i class="fas fa-check-circle" style="color: var(--emerald-green);"></i> 24 sessions (3 months)</li>
                         </ul>
                         <div style="text-align: center; margin-top: 30px;">
-                            <div style="font-size: 2.5rem; font-weight: 900; color: var(--primary-orange);"><span style="font-size: 1rem; color: var(--dark-text); text-decoration: line-through;">$398</span></div>
+                            <div style="font-size: 2.5rem; font-weight: 900; color: var(--primary-orange);"><span style="font-size: 1rem; color: var(--dark-text); text-decoration: line-through;"></span></div>
                             <p style="color: var(--bright-red); font-weight: 700;">50% OFF - Limited Time</p>
                         </div>
                         <a href="#enrollment-form" class="btn btn-primary" style="width: 100%; margin-top: 20px;">
